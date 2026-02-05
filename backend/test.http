@@ -1,0 +1,1 @@
+GET http://localhost:5000/api/results?limit=2&storage=io2
